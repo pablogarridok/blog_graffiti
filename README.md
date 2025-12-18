@@ -2,7 +2,7 @@
 
 Sistema de blog con arquitectura MVC en PHP, MySQL y Docker.
 
-## 🚀 Instalación
+##  Instalación
 
 ### Requisitos previos
 - Docker
@@ -34,5 +34,3 @@ docker-compose up -d
 **Usuario:**
 - Email: antonio@gmail.com
 - Password: password
-
-## 📁 Estructura del proyecto
